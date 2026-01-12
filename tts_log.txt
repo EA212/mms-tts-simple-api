@@ -1,0 +1,16 @@
+nohup: 忽略输入
+2025-12-12 18:22:14,078 - INFO - FFmpeg检查通过，音频转换功能可用
+INFO:     Started server process [79073]
+INFO:     Waiting for application startup.
+2025-12-12 18:22:16,976 - INFO - 模型加载完成！设备：cuda，采样率：16000 Hz
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9880 (Press CTRL+C to quit)
+INFO:     172.19.0.2:38992 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.2:39004 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:58008 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:58020 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:56292 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:51864 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:33362 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:46330 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     172.19.0.4:38502 - "POST /v1/audio/speech HTTP/1.1" 200 OK
